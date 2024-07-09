@@ -1,0 +1,1 @@
+Complete a developing MVP that publish, classify smart contracts written in either Plutus, Marlowe or Aiken for others to create, run dApps with single or combined validation logics through APIs.
