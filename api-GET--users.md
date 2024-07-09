@@ -1,4 +1,6 @@
 
+![getusers](https://github.com/bWorksApp/paas/assets/86997250/6bf3f7ea-625d-4acf-8f5b-d1dfad1da8ac)
+
 ## Endpoints
 
 ### 1. Get User List
